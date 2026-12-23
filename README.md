@@ -2,6 +2,16 @@
 
 <img src="./assets/icon.svg" width="96" align="right"/>
 
+## Get this demo
+
+This demo is part of the [DyadDemos](https://github.com/DyadLang/DyadDemos) collection.
+Get it on its own with:
+
+```sh
+git clone https://github.com/DyadLang/ThermalHouseDemo.git
+cd ThermalHouseDemo
+```
+
 ## The problem
 
 A house in winter leaks heat. Some escapes through the walls, roof, floor,
@@ -58,7 +68,7 @@ starts the house cold, at 15.5 C, and runs 7200 seconds of warm-up.
 
 ### Getting started
 
-Download this folder to your machine and open it in VS Code with the [Dyad
+Open the cloned folder in VS Code with the [Dyad
 extension](https://help.juliahub.com/dyad/dev/getting_started/).
 
 ### Sizing the heater: does 7.5 kW warm the house?
