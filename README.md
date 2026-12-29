@@ -90,16 +90,18 @@ plot(sol)
 
 ### Changing the numbers
 
-Every analysis takes keyword arguments, so you can rerun it against a different
-house or a different day:
+Analysis settings such as the stop time can be changed with keyword arguments:
 
 ```julia
 # Run for 4 hours instead of 2
 sol = TestHouseWinterDesign(stop=14400.0)
-
-# Make the controller more aggressive
-sol = TestControlledHouseWinterDesign(k_p=15000.0, T_i=300.0)
 ```
+
+The controller gains are not analysis keywords: `TestControlledHouseWinterDesign`
+does not accept `k_p` or `T_i`. They are set on the `controlled_house =
+ThermalHouseControlled(..., k_p = 10000.0, T_i = 600.0)` line of
+`TestThermalHouseControlled` in `dyad/ThermalHouseControlled.dyad`. To change
+them, edit that line and run `dyad compile` before restarting Julia.
 
 ## Dyad version
 
